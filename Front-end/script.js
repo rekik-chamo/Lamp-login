@@ -7,4 +7,8 @@ switchButton.addEventListener('click', () => {
     document.body.classList.toggle('on-body');
     lamp.classList.toggle('on-lamp');
     box.classList.toggle('show');
+   
+    
 });
+
+    
