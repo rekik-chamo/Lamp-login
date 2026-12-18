@@ -1,0 +1,39 @@
+.box{
+    width: 360px;
+    min-height: 300px;
+    font-size: 28px;
+}
+.show{
+    visibility: visible;
+    animation: none;
+}
+.on-body{
+    background: linear-gradient(90deg, #594108 22%, #7c5909 58%, #ffb300 100%);
+}
+.on-lamp #head{
+    background-color: hsl(44, 98%, 68%);
+    box-shadow: 0 0 80px 30px hsla(44, 98%, 60%, 0.7);
+}
+#email{
+    margin-left: 25px;
+}
+#signupbtn{
+    width: 100px;
+    height: 36px;
+    margin-top: 10px;
+}
+
+@media (max-width: 594px){
+    .box{
+        width: 300px;
+        min-height: 260px;
+        font-size: 22px;
+    }
+}
+@media (max-width: 960px) and (min-width: 854px){
+    .box{
+        width: 340px;
+        min-height: 300px;
+        font-size: 22px;
+    }
+}
